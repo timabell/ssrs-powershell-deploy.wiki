@@ -1,8 +1,10 @@
-Welcome to the ssrs-powershell-deploy wiki!
+# Welcome
+
+...to the ssrs-powershell-deploy wiki!
 
 If you have some useful info about deploying ssrs reports, go ahead and expand this wiki. Currently just a stub.
 
-Related reading
+## Related reading
 
 * http://sqlblogcasts.com/blogs/sqlandthelike/archive/2013/02/12/deploying-ssrs-artefacts-using-powershell-simply.aspx
 * http://curah.microsoft.com/22200/create-ssrs-reports-using-visual-studio
