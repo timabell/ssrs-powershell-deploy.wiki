@@ -20,4 +20,4 @@ If you have some useful info about deploying ssrs reports, go ahead and expand t
 * http://help.octopusdeploy.com/discussions/problems/16030-how-to-deploy-an-ssrs-report-file-or-project
 * http://sean-bedford.com/SSRS-Deployment-Automation/ - octopus deploy
 * https://msdn.microsoft.com/en-us/library/ms152787.aspx - ssrs web service api documentation
-
+* http://stackoverflow.com/questions/24002197/automated-deployment-options-for-ssrs/31592967#31592967
