@@ -21,3 +21,5 @@ If you have some useful info about deploying ssrs reports, go ahead and expand t
 * http://sean-bedford.com/SSRS-Deployment-Automation/ - octopus deploy
 * https://msdn.microsoft.com/en-us/library/ms152787.aspx - ssrs web service api documentation
 * http://stackoverflow.com/questions/24002197/automated-deployment-options-for-ssrs/31592967#31592967
+
+You might also like this http://timwise.blogspot.co.uk/2015/08/100-reasons-i-hate-ssrs.html
